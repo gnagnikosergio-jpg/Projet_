@@ -1,0 +1,12 @@
+main {
+    background-image: url("Images/R.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: rgb(132, 143, 143);
+    background-attachment: scroll;
+}
+
+header .footer {
+    color: beige;
+}
